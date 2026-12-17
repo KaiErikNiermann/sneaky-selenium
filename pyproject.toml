@@ -43,7 +43,7 @@ classifiers = [
     "Topic :: Utilities",
 ]
 dependencies = [
-    "selenium>=4.54.0",
+    "selenium>=4.55.0",
 ]
 
 [project.optional-dependencies]
@@ -70,7 +70,7 @@ exclude = [
 [tool.poetry.group.dev.dependencies]
 pytest = "^9.2.0"
 flake8 = "^7.5.0"
-tox = "^4.67"
+tox = "^4.68"
 
 [tool.flake8]
 max-line-length = 150
