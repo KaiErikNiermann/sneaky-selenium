@@ -70,7 +70,7 @@ exclude = [
 [tool.poetry.group.dev.dependencies]
 pytest = "^9.2.0"
 flake8 = "^7.5.0"
-tox = "^4.68"
+tox = "^4.71"
 
 [tool.flake8]
 max-line-length = 150
